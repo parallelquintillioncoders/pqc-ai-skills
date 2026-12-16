@@ -128,6 +128,14 @@ Example for Codex:
 npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting-expert --agent codex
 ~~~
 
+Install the separate Tally skills when needed:
+
+~~~bash
+npx skills add parallelquintillioncoders/pqc-ai-skills --skill tallyprime-expert --agent antigravity
+npx skills add parallelquintillioncoders/pqc-ai-skills --skill tally-erp9-expert --agent antigravity
+npx skills add parallelquintillioncoders/pqc-ai-skills --skill tally-integration-developer --agent antigravity
+~~~
+
 ### Install one skill globally
 
 ~~~bash
