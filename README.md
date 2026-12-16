@@ -15,20 +15,17 @@
 | **Client Estimation & Payment Quotation** | Send a concise estimate with price, timeline, payment terms, and prerequisites | [Read guide](.agents/skills/client-estimation-payment-quotation/README.md) |
 | **Client Proposal & Legal Agreement Generator** | Prepare a formal proposal, SOW, and draft development agreement | [Read guide](.agents/skills/client-proposal-legal-agreement-generator/README.md) |
 | **Practical Software Engineering Standards** | Apply relevant coding principles, architecture, file-size guidance, testing, and security without overengineering | [Read guide](.agents/skills/practical-software-engineering-standards/README.md) |
-| **Indian Accounting Expert** | Software-independent Indian accounting, GST/TDS workflows, reconciliations, costing, financial reports, and close controls | [Read guide](.agents/skills/indian-accounting-expert/README.md) |
-| **TallyPrime Expert** | TallyPrime-specific user workflows; requires exact release/build for version-sensitive steps | [Read guide](.agents/skills/tallyprime-expert/README.md) |
-| **Tally.ERP 9 Expert** | Separate legacy-product workflows; no TallyPrime assumptions | [Read guide](.agents/skills/tally-erp9-expert/README.md) |
-| **Tally Integration Developer** | Version-aware XML/JSON/ODBC/TDL integration, safe voucher writes, idempotency, and reconciliation | [Read guide](.agents/skills/tally-integration-developer/README.md) |
+| **Indian Accounting & Tally Expert** | One unified skill for Indian accounting, TallyPrime, Tally.ERP 9, version-aware workflows, and integration development | [Read guide](.agents/skills/indian-accounting-expert/README.md) |
 
 Each skill has a separate README with its purpose, install commands, update commands, and example prompt. The Product Discovery blueprint is table-first and includes screen inventories, navigation matrices, and Mermaid flow diagrams. Use Practical Software Engineering Standards alongside it to define only the engineering rules relevant to the project, including a think-before-coding, simple, surgical, and verifiable implementation workflow.
 
-The accounting foundation is deliberately separate from Tally. Install **Indian Accounting Expert** for accounting rules, then add **TallyPrime Expert** or **Tally.ERP 9 Expert** for the product actually installed. Use **Tally Integration Developer** for APIs, TDL, middleware, and application integration. This prevents product-specific instructions from contaminating general accounting guidance.
+**Indian Accounting Expert** is the single installable accounting skill. It keeps general accounting separate from product-specific sections internally and routes TallyPrime, Tally.ERP 9, and integration requests to the correct guidance.
 
 ## Which project types are supported?
 
 - **New product idea:** Start with Product Discovery & Blueprint Architect. It can help turn a rough idea into a researched product blueprint.
 - **Existing project / defined scope:** Use Software Project Estimation Auditor, then choose the client quotation or formal agreement skill.
-- **Accounting / Tally work:** Use Indian Accounting Expert for the accounting treatment. Add the matching Tally product skill for software steps, or Tally Integration Developer for APIs and automation.
+- **Accounting / Tally work:** Use the single Indian Accounting Expert skill for accounting treatment, TallyPrime/ERP 9 workflows, and integration development.
 
 The three estimation/documentation skills do not invent a complete new product from zero. They expect an existing product or an already-defined scope.
 
@@ -69,14 +66,15 @@ Client Proposal & Legal Agreement Generator
 ### Accounting and Tally
 
 ~~~text
-Accounting question / transaction
+Accounting / TallyPrime / ERP 9 / integration request
         |
         v
-Indian Accounting Expert (accounting foundation)
+Single Indian Accounting Expert skill
         |
-        +--> TallyPrime Expert (TallyPrime release-specific workflow)
-        +--> Tally.ERP 9 Expert (legacy ERP 9 workflow)
-        +--> Tally Integration Developer (XML / JSON / ODBC / TDL)
+        +--> General Indian accounting and compliance
+        +--> TallyPrime release-specific workflows
+        +--> Tally.ERP 9 legacy workflows
+        +--> XML / JSON / ODBC / TDL integration
         |
         v
 Human review before posting, filing, or payment
@@ -110,30 +108,10 @@ Run from the project root. Replace `<skill-name>` and `<agent-id>` with the desi
 npx skills add parallelquintillioncoders/pqc-ai-skills --skill <skill-name> --agent <agent-id>
 ~~~
 
-Install the accounting master skill:
-
-~~~bash
-npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting-expert
-~~~
-
-Example for Antigravity:
+Install the single accounting and Tally skill:
 
 ~~~bash
 npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting-expert --agent antigravity
-~~~
-
-Example for Codex:
-
-~~~bash
-npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting-expert --agent codex
-~~~
-
-Install the separate Tally skills when needed:
-
-~~~bash
-npx skills add parallelquintillioncoders/pqc-ai-skills --skill tallyprime-expert --agent antigravity
-npx skills add parallelquintillioncoders/pqc-ai-skills --skill tally-erp9-expert --agent antigravity
-npx skills add parallelquintillioncoders/pqc-ai-skills --skill tally-integration-developer --agent antigravity
 ~~~
 
 ### Install one skill globally
