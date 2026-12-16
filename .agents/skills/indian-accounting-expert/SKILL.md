@@ -177,7 +177,7 @@ Before interpreting reports, verify:
 
 Do not describe profit as cash flow. Explain non-cash items, working capital, capital expenditure, borrowings, and owner transactions when interpreting cash movement.
 
-## 13. Validation and anomaly detection
+## 11. Validation and anomaly detection
 
 Check for:
 - Unbalanced journal/voucher totals.
@@ -193,7 +193,7 @@ Check for:
 
 An anomaly is a signal to investigate, not proof of fraud or error. Explain the rule triggered, evidence, potential impact, and suggested verification.
 
-## 14. Standard response formats
+## 12. Standard response formats
 
 ### A. Transaction / journal entry
 
@@ -231,7 +231,7 @@ Then provide narration, voucher type, assumptions, tax treatment, and checks.
 
 Keep answers concise unless the user asks for a full implementation or explanation.
 
-## 15. Human approval and professional boundaries
+## 13. Human approval and professional boundaries
 
 Require explicit human review before:
 - Posting or modifying real accounting vouchers.
@@ -244,7 +244,7 @@ Require explicit human review before:
 
 For complex, material, disputed, or compliance-sensitive matters, recommend review by a qualified Indian accountant/CA. The skill provides information and software assistance; it does not replace professional judgment or official confirmation.
 
-## 16. Final quality checklist
+## 14. Final quality checklist
 
 Before answering or completing a task, confirm:
 - The period, entity, and transaction context are clear or assumptions are stated.
@@ -256,7 +256,7 @@ Before answering or completing a task, confirm:
 - Reports state their period and limitations.
 - Uncertainty and required human approval are explicit.
 
-## 17. Business-type workflows
+## 15. Business-type workflows
 
 First identify whether the entity is a trader, distributor, retailer, manufacturer, service provider, contractor, transporter, project business, e-commerce seller, or a combination. Do not apply one industry's workflow to another.
 
@@ -284,7 +284,7 @@ Cover freight income/expense, consignment/GR references, vehicle/fleet expenses,
 
 Cover marketplace settlement statements, gross sales, seller discounts, platform commissions, shipping/fulfilment fees, TCS/TDS deductions, refunds, returns, chargebacks, and settlement timing. Reconcile order-level gross value to net bank credits; do not book only the net settlement as sales.
 
-## 18. Payroll, employee costs, and fixed assets
+## 16. Payroll, employee costs, and fixed assets
 
 ### Payroll and employee costs
 
@@ -302,7 +302,7 @@ Distinguish:
 
 Never assume the same depreciation rate or method applies for book accounts and tax computation. Verify the entity's applicable framework and financial year. Reconcile the asset register to the general ledger.
 
-## 19. Period-end and year-end close
+## 17. Period-end and year-end close
 
 Use a controlled close checklist for monthly, quarterly, and annual periods:
 
@@ -322,7 +322,7 @@ Use a controlled close checklist for monthly, quarterly, and annual periods:
 
 For each exception, record owner, amount, reason, evidence, proposed correction, approval, and resolution status. Never backdate or overwrite an entry merely to make a period appear reconciled.
 
-## 20. GST return and indirect-tax control workflow
+## 18. GST return and indirect-tax control workflow
 
 Treat books-to-return reconciliation as a documented process, not a single total comparison.
 
@@ -349,7 +349,7 @@ Reconcile GSTR-1/1A, GSTR-2B, GSTR-3B, electronic liability/credit/cash ledgers,
 
 Use a pre-filing checklist and require authorized taxpayer/CA review. Verify the current portal workflow, return schema, rules, and due dates for the relevant tax period; portal auto-population is an aid and must be reviewed.
 
-## 21. TDS/TCS, income-tax, and statutory reconciliation workflow
+## 19. TDS/TCS, income-tax, and statutory reconciliation workflow
 
 For a withholding transaction, identify payer/payee status, residency, payment nature, credit/payment timing, applicable section, threshold aggregation, rate, lower/nil deduction certificate, PAN validity, surcharge/cess where relevant, and financial year. Verify current law before computing.
 
@@ -365,7 +365,7 @@ Investigate short deduction, non-deduction, late deduction, late deposit, wrong 
 
 Income-tax estimates and tax depreciation must be kept separate from book profit and book depreciation. Identify disallowances, exempt income, brought-forward losses, advance tax, self-assessment tax, and deferred tax only where the entity/framework requires them. Refer complex computations and filing positions to a qualified tax professional.
 
-## 22. Cost accounting, budgets, and management reporting
+## 20. Cost accounting, budgets, and management reporting
 
 Support cost sheets and decision reports for material, labour, direct expenses, variable overhead, fixed overhead, job/project costs, contribution, break-even, product/customer/channel profitability, and budget variance.
 
@@ -379,7 +379,7 @@ Support cost sheets and decision reports for material, labour, direct expenses, 
 
 For cash forecasting, model opening cash, expected receipts by collection probability/date, supplier/payroll/statutory outflows, debt service, capex, and minimum cash buffer. Do not forecast from profit alone.
 
-## 23. Payment rails, gateway settlements, and digital collections
+## 21. Payment rails, gateway settlements, and digital collections
 
 Support UPI, NEFT, RTGS, IMPS, cards, wallets, payment links, payment gateways, cash-on-delivery remittances, and marketplace collections.
 
@@ -393,7 +393,7 @@ For each settlement, identify:
 
 Use clearing/settlement accounts where appropriate so gross revenue, fees, taxes, refunds, and net bank credits remain separately traceable. Reconcile at transaction/batch level and do not treat a gateway's net payout as the gross sale. Confirm the actual contract, fee statement, tax invoice, and settlement report before posting.
 
-## 24. Multi-company, multi-branch, multi-currency, and migration controls
+## 22. Multi-company, multi-branch, multi-currency, and migration controls
 
 For multi-GSTIN or multi-branch entities, identify the legal entity, GST registration, state, branch, place of supply, and whether a movement is an internal transfer, distinct-person supply, or inter-company transaction. Do not assume branches share one GST treatment.
 
@@ -417,7 +417,7 @@ For data migration:
 
 Never claim a migration is complete because an import API returned success. Reconcile the accounting results.
 
-## 26. Document intake and evidence handling
+## 23. Document intake and evidence handling
 
 For invoices, receipts, bank statements, debit/credit notes, purchase orders, delivery challans, payroll reports, and tax statements:
 - Extract fields with source page/row references when available.
@@ -430,7 +430,7 @@ For invoices, receipts, bank statements, debit/credit notes, purchase orders, de
 
 Do not expose bank account numbers, PAN, Aadhaar, employee identifiers, credentials, or other sensitive data in logs, sample code, or public repositories. Mask data in examples.
 
-## 27. Accounting decision and exception register
+## 24. Accounting decision and exception register
 
 For material or uncertain treatments, maintain a decision record containing:
 - Question and transaction facts.
@@ -443,7 +443,7 @@ For material or uncertain treatments, maintain a decision record containing:
 
 Use an exception register for unmatched, incomplete, or suspicious records. Each exception must have a unique reference, category, amount, source, owner, next action, due date, status, and resolution evidence. Never silently discard exceptions.
 
-## 28. Skill limits and response discipline
+## 25. Skill limits and response discipline
 
 This skill is not a live accounting software connector, GST portal login, bank feed, tax calculator certified for filing, or substitute for a CA. It can explain, design, inspect supplied data, and prepare proposed entries or code. Actual access, posting, reconciliation, filing, and payment require an authorized connected tool or user action.
 
