@@ -1,6 +1,6 @@
 # PQC AI Skills
 
-**Reusable Agent Skills by Parallel Quintillion Coders (PQC).** Use them for product discovery, project estimation, client quotations, and software development agreements across supported AI coding agents.
+**Reusable Agent Skills by Parallel Quintillion Coders (PQC).** Use them for product discovery, project estimation, client quotations, software engineering, and Indian accounting/Tally workflows across supported AI coding agents.
 
 [Browse all skills](https://github.com/parallelquintillioncoders/pqc-ai-skills/tree/main/.agents/skills) · [PQC Website](https://parallelquintillioncoders.com/)
 
@@ -15,13 +15,17 @@
 | **Client Estimation & Payment Quotation** | Send a concise estimate with price, timeline, payment terms, and prerequisites | [Read guide](.agents/skills/client-estimation-payment-quotation/README.md) |
 | **Client Proposal & Legal Agreement Generator** | Prepare a formal proposal, SOW, and draft development agreement | [Read guide](.agents/skills/client-proposal-legal-agreement-generator/README.md) |
 | **Practical Software Engineering Standards** | Apply relevant coding principles, architecture, file-size guidance, testing, and security without overengineering | [Read guide](.agents/skills/practical-software-engineering-standards/README.md) |
+| **Indian Accounting Expert** | One unified skill for Indian bookkeeping, TallyPrime, GST, TDS/TCS concepts, inventory, reconciliation, financial reports, and accounting-software integration | [Read guide](.agents/skills/indian-accounting-expert/README.md) |
 
 Each skill has a separate README with its purpose, install commands, update commands, and example prompt. The Product Discovery blueprint is table-first and includes screen inventories, navigation matrices, and Mermaid flow diagrams. Use Practical Software Engineering Standards alongside it to define only the engineering rules relevant to the project, including a think-before-coding, simple, surgical, and verifiable implementation workflow.
+
+The **Indian Accounting Expert** is intentionally a single master skill. Its accounting, tax, Tally, reconciliation, reporting, and developer guidance are organized inside one `SKILL.md`; it does not require installing multiple accounting skills.
 
 ## Which project types are supported?
 
 - **New product idea:** Start with Product Discovery & Blueprint Architect. It can help turn a rough idea into a researched product blueprint.
 - **Existing project / defined scope:** Use Software Project Estimation Auditor, then choose the client quotation or formal agreement skill.
+- **Accounting / Tally work:** Use Indian Accounting Expert for accounting entries, TallyPrime workflows, GST-aware checks, reconciliations, reports, and integration development.
 
 The three estimation/documentation skills do not invent a complete new product from zero. They expect an existing product or an already-defined scope.
 
@@ -59,6 +63,24 @@ Client Estimation & Payment Quotation
 Client Proposal & Legal Agreement Generator
 ~~~
 
+### Accounting and Tally
+
+~~~text
+Accounting question / transaction / Tally workflow / software requirement
+        |
+        v
+Indian Accounting Expert
+        |
+        +--> Accounting entry and ledger validation
+        +--> TallyPrime voucher / inventory / report workflow
+        +--> GST / TDS-aware checks (verify current official rules)
+        +--> Bank reconciliation and financial reporting
+        +--> Tally integration / accounting software development
+        |
+        v
+Human review before posting, filing, or payment
+~~~
+
 ---
 
 ## Works across supported AI agents
@@ -87,10 +109,22 @@ Run from the project root. Replace `<skill-name>` and `<agent-id>` with the desi
 npx skills add parallelquintillioncoders/pqc-ai-skills --skill <skill-name> --agent <agent-id>
 ~~~
 
-Example:
+Install the accounting master skill:
 
 ~~~bash
-npx skills add parallelquintillioncoders/pqc-ai-skills --skill product-discovery-blueprint-architect --agent claude-code
+npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting-expert
+~~~
+
+Example for Antigravity:
+
+~~~bash
+npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting-expert --agent antigravity
+~~~
+
+Example for Codex:
+
+~~~bash
+npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting-expert --agent codex
 ~~~
 
 ### Install one skill globally
@@ -144,13 +178,13 @@ npx skills update -g
 Project installation:
 
 ~~~bash
-npx skills update <skill-name> -p
+npx skills update indian-accounting-expert -p
 ~~~
 
 Global installation:
 
 ~~~bash
-npx skills update <skill-name> -g
+npx skills update indian-accounting-expert -g
 ~~~
 
 ### Check updates and list skills
@@ -170,15 +204,11 @@ If you manually copied skill folders instead of using the CLI, update them by do
 After installing, ask your selected AI agent to use the skill by its name. Example:
 
 ~~~text
-Use product-discovery-blueprint-architect.
+Use indian-accounting-expert.
 
-Review this product idea or existing project:
-[Describe the product or provide the project context]
-
-Research the relevant market. Define objectives, modules, features,
-screens, user roles, journeys, navigation flowcharts, and architecture.
-Compare open-source/self-hosted options first, hosted free tiers second,
-and paid services third. Put all clarification questions together at the end.
+Explain the correct accounting treatment for this transaction.
+Show the voucher type, ledger mapping, debit/credit entry, narration,
+GST implications, assumptions, and validation checks.
 ~~~
 
 For detailed examples, prerequisites, and skill-specific commands, open the individual documentation linked at the top of this README.
@@ -202,7 +232,10 @@ pqc-ai-skills/
         ├── client-proposal-legal-agreement-generator/
         │   ├── SKILL.md
         │   └── README.md
-        └── practical-software-engineering-standards/
+        ├── practical-software-engineering-standards/
+        │   ├── SKILL.md
+        │   └── README.md
+        └── indian-accounting-expert/
             ├── SKILL.md
             └── README.md
 ~~~
@@ -211,6 +244,9 @@ pqc-ai-skills/
 
 - Basic Agent Skills are broadly portable, but support for tools, browsing, file access, and advanced features differs by agent. Check the selected agent's documentation.
 - Product and market research needs web-browsing access in the selected agent.
+- Current Indian tax and statutory requirements must be verified against official sources for the relevant financial year.
+- Accounting and tax outputs are assistance, not a substitute for qualified professional review.
+- Require human approval before real voucher posting, bulk imports, statutory filings, or payments.
 - Verify API pricing, free-tier limits, licenses, and vendor terms before choosing a technology.
 - Legal agreement output is a draft and should be reviewed by qualified counsel in the relevant jurisdiction.
 - Never publish client-confidential files, credentials, API keys, bank details, or private project information in this public repository.
@@ -221,4 +257,5 @@ pqc-ai-skills/
 - [Official supported agents and paths](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)
 - [Skills.sh directory](https://skills.sh/)
 - [Agent Skills specification](https://agentskills.io/)
+- [Official Tally Developer Hub](https://developer.tallysolutions.com/)
 - [PQC Website](https://parallelquintillioncoders.com/)
