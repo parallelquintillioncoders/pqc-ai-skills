@@ -2,15 +2,16 @@
 
 A single, unified Agent Skill for Indian accounting, bookkeeping, TallyPrime, GST, financial reporting, reconciliation, and accounting-software development.
 
-## What it covers
+## Coverage
 
-- Double-entry bookkeeping, journals, ledgers, trial balance, and chart of accounts.
-- TallyPrime company setup, vouchers, inventory, reports, backups, and workflows.
-- Indian GST concepts, ITC, return reconciliation, TDS/TCS, and compliance-aware checks.
-- Bank reconciliation, receivables, payables, cash management, and ageing.
-- P&L, balance sheet, cash-flow interpretation, and financial analysis.
-- Tally XML/JSON/ODBC/TDL integration concepts and accounting application architecture.
-- Validation, anomaly detection, audit trails, security, and human approval controls.
+- Double-entry bookkeeping, ledgers, vouchers, financial statements, and accounting policies.
+- Trading, retail/POS, manufacturing, service, project, transport, and e-commerce workflows.
+- GST return reconciliation, ITC exceptions, TDS/TCS, payroll, and statutory controls.
+- Inventory, job costing, fixed assets, depreciation, period close, and year-end close.
+- Bank, UPI, card, payment gateway, marketplace, and cash settlement reconciliation.
+- Budgets, MIS, cash forecasts, receivable/payable ageing, and profitability.
+- TallyPrime workflows, TDL, XML/JSON/ODBC integration, migration, failure recovery, and test strategy.
+- Document extraction, audit evidence, anomaly detection, and approval controls.
 
 ## Install
 
@@ -40,38 +41,67 @@ npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting
 
 ## Example prompts
 
-~~~text
-Use indian-accounting-expert.
-
-Explain the correct accounting treatment for this transaction.
-Show the voucher type, ledger mapping, debit/credit entry, narration,
-GST implications, assumptions, and validation checks.
-~~~ 
+### Accounting transaction
 
 ~~~text
 Use indian-accounting-expert.
 
-I am building an accounting module that integrates with TallyPrime.
-Review the data model, voucher posting flow, idempotency, audit trail,
-GST calculations, and test strategy. Verify version-specific Tally
-integration details against official documentation.
+Explain the accounting treatment for this transaction. Show the voucher,
+ledger mapping, debit/credit entry, narration, tax implications, evidence,
+assumptions, and validation checks. Do not invent missing details.
 ~~~
 
+### GST reconciliation
+
 ~~~text
 Use indian-accounting-expert.
 
-Help me reconcile this bank statement with the ledger. Match only when
-the evidence is sufficient and list ambiguous/unmatched transactions
-separately. Do not post adjustments.
+Reconcile my sales register, purchase register, GSTR-1, GSTR-2B and
+GSTR-3B for the selected tax period. Create separate exception lists
+for missing, duplicate, mismatched, and potentially ineligible items.
+Do not file anything or assume ITC eligibility.
 ~~~
 
-## Safety and accuracy
+### Tally integration development
 
-- Verify current statutory rules, rates, thresholds, and due dates against official Indian sources for the relevant financial year.
-- Never invent accounting or tax facts.
-- Use a test company and backup before Tally data changes or bulk imports.
-- Require human approval for real voucher posting, statutory filings, and payments.
+~~~text
+Use indian-accounting-expert.
+
+Design a TallyPrime integration for my application. Establish the target
+Tally version and deployment first. Cover read/write flows, master mapping,
+voucher validation, idempotency, uncertain timeouts, audit logs, security,
+migration, test cases, and reconciliation. Verify version-specific
+details against official Tally documentation.
+~~~
+
+### Period close
+
+~~~text
+Use indian-accounting-expert.
+
+Prepare a month-end close checklist for this business. Include bank,
+gateway, GST, TDS, payroll, inventory, fixed assets, receivables, payables,
+accruals, suspense accounts, trial balance and approval evidence.
+~~~
+
+## Accuracy and safety
+
+- Verify current statutory rules, rates, thresholds, forms, and due dates against official Indian sources for the relevant financial year.
+- Treat portal auto-population as a starting point for review, not as final approval or proof of filing.
+- Never invent accounting, tax, Tally menu paths, API behavior, or ledger data.
+- Use a test company and backup before Tally data changes, bulk imports, or migration.
+- Never blindly retry a voucher write after a timeout; first verify whether it succeeded.
+- Require human approval for real voucher posting, statutory filings, payments, and period close.
 - Treat this skill as accounting and software assistance, not a substitute for a qualified CA's review.
+
+## Official references
+
+- [Tally Developer Hub](https://developer.tallysolutions.com/)
+- [TallyPrime features](https://help.tallysolutions.com/tallyprime-get-started/)
+- [TallyPrime GST setup](https://help.tallysolutions.com/setting-up-gst-in-tallyprime/)
+- [TallyPrime inventory and job work](https://help.tallysolutions.com/inventory-tally/)
+- [GST Portal GSTR-2B guide](https://tutorial.gst.gov.in/userguide/returns/Manual_gstr2b.htm)
+- [GST Portal GSTR-3B guide](https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm)
 
 ## Update
 
