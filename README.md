@@ -15,17 +15,17 @@
 | **Client Estimation & Payment Quotation** | Send a concise estimate with price, timeline, payment terms, and prerequisites | [Read guide](.agents/skills/client-estimation-payment-quotation/README.md) |
 | **Client Proposal & Legal Agreement Generator** | Prepare a formal proposal, SOW, and draft development agreement | [Read guide](.agents/skills/client-proposal-legal-agreement-generator/README.md) |
 | **Practical Software Engineering Standards** | Apply relevant coding principles, architecture, file-size guidance, testing, and security without overengineering | [Read guide](.agents/skills/practical-software-engineering-standards/README.md) |
-| **Indian Accounting & Tally Expert** | One unified skill for Indian accounting, TallyPrime, Tally.ERP 9, version-aware workflows, and integration development | [Read guide](.agents/skills/indian-accounting-expert/README.md) |
+| **Professional Indian Accountant & Tally Expert** | Professional accounting, income tax, GST, audit support, corporate compliance, industry accounting, TallyPrime/ERP 9, and integrations | [Read guide](.agents/skills/indian-accounting-expert/README.md) |
 
 Each skill has a separate README with its purpose, install commands, update commands, and example prompt. The Product Discovery blueprint is table-first and includes screen inventories, navigation matrices, and Mermaid flow diagrams. Use Practical Software Engineering Standards alongside it to define only the engineering rules relevant to the project, including a think-before-coding, simple, surgical, and verifiable implementation workflow.
 
-**Indian Accounting Expert** is the single installable accounting skill. It keeps general accounting separate from product-specific sections internally and routes TallyPrime, Tally.ERP 9, and integration requests to the correct guidance.
+**Professional Indian Accountant & Tally Expert** is the single installable accounting skill. It keeps general accounting separate from product-specific sections internally and routes TallyPrime, Tally.ERP 9, and integration requests to the correct guidance.
 
 ## Which project types are supported?
 
 - **New product idea:** Start with Product Discovery & Blueprint Architect. It can help turn a rough idea into a researched product blueprint.
 - **Existing project / defined scope:** Use Software Project Estimation Auditor, then choose the client quotation or formal agreement skill.
-- **Accounting / Tally work:** Use the single Indian Accounting Expert skill for accounting treatment, TallyPrime/ERP 9 workflows, and integration development.
+- **Accounting / Tally work:** Use the single Professional Indian Accountant & Tally Expert skill for accounting treatment, TallyPrime/ERP 9 workflows, and integration development.
 
 The three estimation/documentation skills do not invent a complete new product from zero. They expect an existing product or an already-defined scope.
 
@@ -69,7 +69,7 @@ Client Proposal & Legal Agreement Generator
 Accounting / TallyPrime / ERP 9 / integration request
         |
         v
-Single Indian Accounting Expert skill
+Single Professional Indian Accountant & Tally Expert skill
         |
         +--> General Indian accounting and compliance
         +--> TallyPrime release-specific workflows
@@ -108,7 +108,7 @@ Run from the project root. Replace `<skill-name>` and `<agent-id>` with the desi
 npx skills add parallelquintillioncoders/pqc-ai-skills --skill <skill-name> --agent <agent-id>
 ~~~
 
-Install the single accounting and Tally skill:
+Install the single professional accounting and Tally skill:
 
 ~~~bash
 npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting-expert --agent antigravity
