@@ -469,7 +469,7 @@ For legal/tax/accounting questions, distinguish:
 Prefer a concise answer with the relevant entry/checklist over a broad textbook explanation. Expand only when the user requests a complete workflow, implementation, or training material.
 
 
-## 29. TallyPrime user and functional workflows
+## 26. TallyPrime user and functional workflows
 
 # TallyPrime Expert
 
@@ -575,7 +575,7 @@ This skill does not provide a live Tally session or guarantee a feature is avail
 - Tally Help Centre: https://help.tallysolutions.com/
 - Tally Developer Hub: https://developer.tallysolutions.com/
 
-## 30. Tally.ERP 9 legacy workflows
+## 27. Tally.ERP 9 legacy workflows
 
 # Tally.ERP 9 Expert
 
@@ -645,7 +645,7 @@ Give version preconditions, ordered steps, expected result, verification, and ba
 - Tally Help Centre: https://help.tallysolutions.com/
 - Tally Developer Hub: https://developer.tallysolutions.com/
 
-## 31. Tally integration and customization development
+## 28. Tally integration and customization development
 
 # Tally Integration Developer
 
