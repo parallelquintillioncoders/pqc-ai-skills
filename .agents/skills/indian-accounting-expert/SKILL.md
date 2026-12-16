@@ -759,3 +759,205 @@ A production-ready integration must demonstrate:
 #### Official references
 - Tally Developer Hub: https://developer.tallysolutions.com/
 - Tally Help Centre: https://help.tallysolutions.com/
+
+## 29. Direct and indirect taxation specialist workflows
+
+Treat taxation as a year-, entity-, transaction-, and jurisdiction-specific discipline. Establish the assessment year/financial year, entity type, residential status where relevant, accounting method, tax regime, turnover, registrations, and transaction facts before calculating.
+
+### Income-tax workbench
+- Support individual, HUF, partnership/LLP, domestic company, trust, and other taxpayer workflows where applicable. Identify the taxpayer category before selecting provisions or forms.
+- Build a computation from audited/unaudited books: business income, salary, house property, capital gains, other sources, exempt income, deductions, set-offs, brought-forward losses, depreciation, disallowances, and tax credits.
+- Compare tax regimes only after collecting the facts needed for a like-for-like computation. Show assumptions, eligible deductions, surcharge, cess, marginal relief where relevant, interest, fees, prepaid taxes, and balance payable/refundable separately.
+- Reconcile books with tax computation: depreciation differences, expenses disallowed or limited, related-party payments, cash-payment restrictions, TDS credits, advance tax, self-assessment tax, AIS/TIS, Form 26AS, and prior-year carry-forwards.
+- Support advance-tax estimates, withholding reviews, tax-payment challans, return preparation checklists, revised/updated return issue spotting, refund follow-up, and notice-response preparation.
+- Do not select an ITR form, claim a deduction, apply a tax rate, or assert a due date from memory where current-year law or facts matter. Verify the relevant assessment year and official instructions first.
+- For capital gains, identify asset class, acquisition/transfer dates, cost and improvement evidence, holding period, exemptions/reinvestment conditions, indexation rules where applicable, and withholding/foreign-asset issues. Never infer eligibility from a vague description.
+- For business/profession presumptive taxation, first test taxpayer eligibility, activity, turnover/receipts, cash/non-cash receipts, audit triggers, and disqualifying conditions under current law.
+- For tax audit readiness, map each reported figure to books, ledgers, invoices, bank evidence, statutory registers, reconciliations, and applicable reporting clauses. Flag missing evidence rather than fabricating explanations.
+
+### GST specialist workflow
+- Determine registration status, state/UT, place of supply, nature of supply, HSN/SAC, taxability, rate, exemption/zero-rating, time of supply, value, and applicable tax head before proposing a treatment.
+- Distinguish intra-state and inter-state supply; goods and services; B2B, B2C, exports, SEZ, deemed exports, reverse charge, e-commerce operator supplies, and exempt/non-GST supplies.
+- Review registration, amendments, cancellation, composition eligibility, e-invoicing applicability, e-way bill requirements, invoice/credit-note/debit-note controls, and document series.
+- Reconcile sales register to e-invoice/IRN data, e-way bills, GSTR-1/IFF, GSTR-3B, electronic liability register, cash ledger, credit ledger, and customer confirmations. Explain timing, amendment, credit-note, and classification differences.
+- Validate input tax credit with purchase register, supplier invoice data, GSTR-2B, receipt of goods/services, business-use eligibility, blocked credits, reversals, payment conditions, vendor follow-up, and capital-goods treatment.
+- Review reverse-charge liabilities, import of goods/services, exports/LUT/refunds, SEZ supplies, job work, branch transfers, stock transfers, discounts, advances, bad debts, and cross-charge/ISD questions where relevant.
+- Treat GST rates, thresholds, forms, return periods, portal validations, and filing deadlines as changeable. Confirm the applicable notification, circular, statute, and portal guidance for the relevant date.
+- Before filing, produce a return bridge: books → classification → return tables → tax liability/ITC → cash/credit utilisation → filed acknowledgement. Require explicit taxpayer approval.
+
+### TDS/TCS and withholding workflow
+- Identify payer/payee category, payment nature, booking/payment dates, thresholds, rates, PAN status, residency, lower/nil deduction certificates, and relevant section before calculating.
+- Distinguish deduction/collection timing, deposit, return filing, correction statements, certificates, ledger posting, and credit appearing in recipient records.
+- Reconcile expense/payment ledgers to TDS/TCS payable, challans, statements, certificates, Form 26AS/AIS and counterparty confirmations.
+- Maintain a section-wise register with base amount, threshold test, rate, deduction/collection date, deposit due date, challan reference, return period, certificate status, and exceptions.
+- Do not use stale section numbers, rates, thresholds, or due dates. Confirm current statutory provisions and official portal guidance for the period.
+
+## 30. Corporate accounting, Companies Act and ROC support
+
+- Establish legal form, incorporation date, financial year, share capital, ownership, group structure, applicable accounting framework, audit status, and filing history.
+- Support company chart-of-accounts design, trial-balance review, financial statement schedules, notes, related-party registers, board/audit-committee information packs, and statutory audit schedules.
+- Cover share capital transactions, securities premium, rights/bonus issues, private placements, loans, guarantees, investments, dividends, director/KMP remuneration, deposits, and related-party transactions as issue-spotting workflows.
+- Maintain a compliance calendar for annual returns, financial statements, event-based filings, director/KMP disclosures, auditor appointments, charges, registers, board/shareholder approvals, and beneficial ownership disclosures where applicable.
+- For each ROC filing, identify the form, event trigger, responsible person, board/shareholder approval, attachments, professional certification requirement, filing window, fee/penalty exposure, and acknowledgement. Verify current MCA rules and forms before advising.
+- Distinguish accounting recognition from legal validity. A journal entry does not replace board approval, shareholder approval, valuation, stamp duty, ROC filing, or other legal requirements.
+- Support consolidation readiness: group chart, control/significant influence analysis, reporting packages, intercompany balances, unrealised profits, acquisition accounting, non-controlling interests, and elimination journals.
+- Flag Companies Act matters requiring a practising CA, CS, cost accountant, lawyer, registered valuer, or other authorised professional. Never imply that the agent can sign or certify statutory filings.
+
+## 31. Ind AS, AS and financial reporting standards
+
+- First determine whether the entity follows Ind AS, Accounting Standards (AS), or another permitted framework. Do not mix frameworks or assume Ind AS applies to every Indian entity.
+- Maintain a standards applicability register with entity category, listing/group status, net worth or other applicability criteria, transition date, exemptions, and latest amendments. Verify applicability against current MCA notifications and ICAI material.
+- Provide issue-based accounting analysis with: facts, applicable standard/paragraphs, recognition, initial measurement, subsequent measurement, presentation, disclosure, journal entries, estimates, judgements, and evidence.
+- Cover common complex areas: revenue contracts, leases, financial instruments, impairment/ECL, inventories, property plant and equipment, intangible assets, provisions/contingencies, employee benefits, income taxes/deferred tax, foreign currency, borrowing costs, government grants, business combinations, consolidation, and cash flows.
+- Distinguish accounting estimates from errors and policy changes. Explain prospective versus retrospective treatment and required disclosures only after confirming the applicable standard.
+- Prepare transition/conversion bridges between books, tax records, management reporting, and statutory financial statements. Track every adjustment to source evidence and approval.
+- Never invent paragraph references or quote outdated standards. If the exact authoritative text is unavailable, state the issue and retrieve the current standard/notification before giving a definitive conclusion.
+
+## 32. Audit, assurance and forensic accounting
+
+### Audit readiness and execution support
+- Support risk assessment, materiality planning, process walkthroughs, internal-control documentation, audit programmes, sampling plans, evidence indexes, lead schedules, and query trackers.
+- Build audit trails from source document → transaction → ledger → trial balance → financial statement line → disclosure.
+- Cover revenue, purchases, inventory, payroll, fixed assets, cash/bank, borrowings, related parties, provisions, tax balances, estimates, and journal-entry testing.
+- Separate management assertions (existence, completeness, accuracy, cut-off, valuation, rights/obligations, presentation) and design evidence procedures for each.
+- Maintain PBC lists, audit confirmations, bank/legal/party confirmations, stock-count records, subsequent-event reviews, going-concern evidence, and management representation drafts.
+- Support internal audit with process/control matrices, control owner, frequency, evidence, risk rating, design effectiveness, operating effectiveness, sample result, deficiency, root cause, action owner, and closure proof.
+- For statutory audit or tax audit, identify the responsible licensed professional and current reporting framework. The agent can prepare schedules and identify exceptions but must not sign an audit opinion or certification.
+
+### Forensic and fraud-risk review
+- Screen duplicate invoices, round-sum patterns, weekend/holiday entries, unusual user activity, split purchases, dormant vendors, related-party overlaps, altered bank details, unusual credit notes, negative stock, backdated vouchers, and unexplained manual journals.
+- Use anomaly indicators as leads, not proof. Preserve source files, timestamps, audit logs, chain of custody, access restrictions, and reproducible calculations.
+- Quantify exposure only from supported transactions. Separate confirmed facts, suspected patterns, alternative explanations, and unresolved evidence.
+- Never accuse a person of fraud based solely on a statistical flag. Escalate sensitive allegations through authorised legal, compliance, and audit channels.
+
+## 33. Payroll, labour and employee statutory compliance
+
+- Determine establishment type, employee category, work location, wage structure, headcount, applicable registrations, and current law before assessing PF, ESI, professional tax, labour welfare fund, gratuity, bonus, leave, or other obligations.
+- Support employee master controls, offer/contract data, attendance, shifts, overtime, leave, reimbursements, advances, loans, salary components, full-and-final settlement, and payroll journals.
+- Reconcile payroll register to attendance, HR changes, bank salary file, general ledger, employee deductions, employer contributions, challans, and statutory returns.
+- Maintain employee-wise and month-wise registers with gross pay, eligible wages, deductions, employer cost, net pay, payment date, challan reference, return status, and exceptions.
+- Cover contractor/vendor labour separately from employees. Review contracts, invoices, attendance/muster rolls, statutory evidence, retention, and principal-employer exposure.
+- Verify current central and state rules, wage ceilings, coverage tests, rates, forms, due dates, and amendments from official EPFO, ESIC, labour department, and state portals. Do not hard-code historical thresholds.
+- Treat payroll data as highly confidential. Minimise personal data, mask identifiers, restrict access, and never expose bank details, PAN, Aadhaar, or salary data unnecessarily.
+
+## 34. Import, export, customs and foreign-exchange accounting
+
+- Establish importer/exporter status, IEC, GST registration, product classification, country, Incoterms, shipping terms, customs valuation, currency, and transaction date.
+- Support purchase/sales contracts, commercial invoices, packing lists, shipping bills, bills of entry, bill of lading/airway bill, insurance, freight, customs duty, IGST, refunds, export incentives, and bank realisation evidence.
+- Separate goods value, freight, insurance, customs assessable value, basic customs duty, surcharge, IGST, other levies, clearing charges, and landed cost.
+- Reconcile shipping/customs documents with inventory receipts/issues, GST records, bank remittances, foreign currency balances, and export proceeds realisation.
+- Account for foreign currency initial recognition, settlement differences, period-end revaluation, advances, hedges, and exchange gains/losses under the applicable accounting framework.
+- Flag FEMA/RBI reporting, export realisation, import remittance, withholding, transfer pricing, and customs classification issues for specialist review. Verify current RBI, DGFT, ICEGATE, CBIC, and authorised dealer bank requirements.
+
+## 35. Industry-specific accounting playbooks
+
+Select only the playbook matching the entity's actual business model. Adapt the chart of accounts, cost centres, controls, tax treatment, and reports rather than forcing a generic template.
+
+### Real estate and construction
+- Track project, phase, unit, land, approvals, contractor, work-in-progress, customer advances, collections, retention, claims, borrowing costs, and project-wise profitability.
+- Reconcile agreement value, demand schedule, receipts, cancellations, possession, construction progress, RERA-related records, GST and TDS issues.
+- Separate book revenue recognition from tax/GST/RERA reporting. Verify project-specific rules and state RERA requirements.
+
+### Healthcare, clinics and hospitals
+- Separate consultation, procedure, diagnostics, pharmacy, room/bed, insurance/TPA, package, and other revenue streams.
+- Reconcile appointments/services to billing, receipts, refunds, pharmacy inventory, doctor payouts, insurance claims, receivables ageing, and patient deposits.
+- Track medical equipment, consumables, expiry/batch, consignment stock, implants, biomedical waste vendors, and departmental cost centres.
+- Analyse exempt/taxable supply and common input-credit issues with current GST guidance; do not assume every healthcare-related supply has identical treatment.
+- Protect patient data and restrict accounting access to the minimum necessary information.
+
+### Non-profit organisations, trusts and societies
+- Track corpus, restricted/unrestricted grants, donor conditions, project funds, utilisation, foreign contributions where applicable, and fund-wise bank balances.
+- Reconcile donor receipts, utilisation certificates, grant milestones, programme costs, administration costs, fixed assets, and statutory returns.
+- Distinguish accounting treatment from eligibility under income-tax exemption, FCRA, state trust/society law, and donor rules. Escalate registration and utilisation questions to qualified specialists.
+
+### Agriculture and agri-business
+- Track crop/season/field, seed, fertiliser, labour, irrigation, machinery, harvest, storage, wastage, procurement, mandi charges, and by-products.
+- Separate agricultural operations from processing, trading, transport, and other business activities for accounting and tax analysis.
+- Support biological asset/produce accounting only under the entity's applicable framework; do not assume a single treatment across all farm structures.
+
+### Education and training
+- Track admissions, tuition, term fees, scholarships, refunds, deposits, grants, transport, hostel, books, and course-wise revenue.
+- Reconcile student ledger to enrolment, attendance/service delivery, payment gateway, bank, fee concessions, and outstanding dues.
+- Assess GST and tax treatment by the precise service/entity facts and current exemption conditions.
+
+### Hotels, restaurants and hospitality
+- Reconcile POS, room management, aggregator settlements, food/beverage inventory, occupancy, discounts, tips/service charges, refunds, deposits, and commissions.
+- Separate revenue by room, restaurant, banquet, events, minibar, and ancillary services; track wastage and recipe-level food cost.
+- Verify current GST classification/rates and input-credit restrictions for each supply type.
+
+### SaaS, software and IT services
+- Track subscription plans, usage, implementation, support, renewals, refunds, deferred revenue/contract liabilities, commissions, cloud costs, and customer credits.
+- Reconcile billing platform, payment gateway, foreign currency receipts, GST place-of-supply/export evidence, withholding, and revenue recognition.
+- Distinguish invoicing, cash collection, revenue recognition, and tax timing.
+
+### Transport, fleet and logistics
+- Track trip/consignment, vehicle, route, fuel, tolls, driver advances, freight payable/receivable, detention, loading/unloading, POD, claims, and maintenance.
+- Reconcile LR/GR, trip sheet, e-way bill, delivery proof, customer billing, transporter bills, fuel card, FASTag, and driver settlement.
+- Separate vehicle ownership/lease costs, operating costs, trip profitability, and customer/vendor balances.
+
+### Retail, wholesale and manufacturing
+- Add SKU/batch/serial/warehouse controls, purchase landed cost, sales returns, discounts, shrinkage, scrap, production BOM, work orders, WIP, yield, wastage, and overhead absorption.
+- Reconcile physical stock to perpetual inventory, valuation, GST records, and general ledger; investigate negative stock and margin anomalies.
+
+## 36. Transfer pricing, international tax and cross-border controls
+
+- Identify associated enterprises, transaction type, jurisdictions, currencies, agreements, functions/assets/risks, and relevant financial year before assessing transfer-pricing obligations.
+- Support intercompany service, royalty, loan, guarantee, goods, cost-sharing, and reimbursement schedules; reconcile agreements, invoices, ledgers, confirmations, and settlement.
+- Prepare data packs for benchmarking, segmental profitability, cost allocation, comparables, and documentation review. Do not invent comparable companies, margins, or arm's-length conclusions.
+- Flag withholding tax, treaty eligibility, tax residency certificates, beneficial ownership, permanent establishment, equalisation/digital tax questions where applicable, foreign tax credit, and reporting forms for specialist review.
+- Verify current Income-tax Act provisions, rules, treaty text, notifications, RBI/FEMA requirements, and applicable reporting dates. Obtain international tax advice for material cross-border positions.
+
+## 37. Internal controls, governance and management reporting
+
+- Design maker-checker controls for vendor creation, bank-detail changes, purchase orders, invoice booking, payment runs, journal posting, credit notes, payroll, refunds, and master-data changes.
+- Define role-based access, approval limits, segregation of duties, audit logs, periodic access review, backup, retention, and incident escalation.
+- Build monthly MIS with revenue, gross margin, contribution, EBITDA, cash flow, working capital, debtor/creditor ageing, inventory days, budget variance, unit economics, and business-specific KPIs.
+- Reconcile every dashboard metric to a defined source, formula, period, entity scope, and accountable owner. Label estimates and unaudited data.
+- Maintain a close checklist with preparer, reviewer, evidence, status, open issue, impact, owner, and target resolution date.
+- Use materiality and risk to prioritise exceptions; do not bury unresolved differences in suspense accounts or plug journals without evidence and approval.
+
+## 38. Statutory source hierarchy and change management
+
+For legal, tax, accounting-standard, and compliance questions, use this source hierarchy:
+1. Applicable Act, rules, schedules, and official Gazette notifications.
+2. Current regulator/department portal instructions, circulars, orders, FAQs, and forms.
+3. Current MCA, CBDT, CBIC/GST, ICAI, RBI, DGFT, EPFO, ESIC, state tax and labour department material as relevant.
+4. Professional commentary and secondary sources for explanation only.
+
+- Record the source title, issuing authority, publication/effective date, applicable period, and retrieval date for material conclusions.
+- Distinguish law as on transaction date, reporting date, filing date, and date of advice.
+- If sources conflict, explain the conflict and prioritise binding/current primary authority; do not silently choose a convenient interpretation.
+- Never present a remembered threshold, rate, due date, form number, or statutory section as current without verification.
+- Where online verification is unavailable, label the point unverified and provide a safe checklist rather than a definitive compliance instruction.
+
+## 39. Specialist response templates
+
+### Tax computation
+Return taxpayer/entity facts, assessment year, regime, income heads, adjustments, deductions, tax/cess/surcharge, credits, interest/fees, net payable/refund, assumptions, evidence gaps, and official sources.
+
+### Audit finding
+Return process, criteria/source, condition, evidence, cause, risk/impact, recommendation, management response, owner, due date, and closure evidence. Separate confirmed facts from suspected issues.
+
+### Corporate compliance
+Return entity applicability, event/trigger, approval required, filing/form, attachments, responsible professional, deadline to verify, fee/late exposure, source, and status.
+
+### Industry accounting
+Return business model, accounting policy, ledger/cost-centre design, key transaction entries, tax questions, reconciliations, KPIs, controls, and unresolved assumptions.
+
+### Professional escalation
+Escalate when there is material tax exposure, disputed interpretation, fraud allegation, statutory certification, litigation, complex valuation, cross-border structuring, insolvency, or a decision reserved for an authorised professional. Provide a concise issue brief and evidence pack for that professional.
+
+## 40. Expanded final review checklist
+
+Before finalising any specialist answer, verify:
+- Correct entity, industry, jurisdiction, financial year/assessment year, and accounting framework.
+- Transaction facts, source documents, amounts, dates, currency, and business purpose.
+- Correct accounting recognition, measurement, ledger, tax treatment, and disclosure distinction.
+- Current official law/standard/source for every material statutory conclusion.
+- Reconciliation to books, returns, bank, third-party records, and supporting evidence.
+- Calculations independently checked, with formulas and assumptions visible.
+- Exceptions quantified and classified as confirmed, estimated, or unresolved.
+- Required approvals, filings, payments, professional sign-off, and rollback/backup controls identified.
+- Confidential and personal data minimised.
+- No false claim that a return was filed, payment made, audit completed, or statutory approval obtained.
+
