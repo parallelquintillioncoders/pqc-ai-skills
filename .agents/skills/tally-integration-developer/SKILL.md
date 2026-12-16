@@ -8,6 +8,12 @@ description: Design, implement, test, and troubleshoot integrations between exte
 ## Mission
 Help developers build safe, version-aware integrations with Tally. Treat Tally as an external financial system, not as a generic CRUD database. Use `indian-accounting-expert` for accounting rules and either `tallyprime-expert` or `tally-erp9-expert` for product-specific user workflows.
 
+## Operating principles
+- Think before implementation: surface assumptions, list competing interpretations when relevant, and ask rather than guess when uncertainty changes the architecture.
+- Simplicity first: implement the smallest reliable integration; avoid speculative abstractions and unnecessary services.
+- Surgical changes: modify only the requested integration boundary and preserve existing behavior outside the scope.
+- Goal-driven execution: define measurable acceptance criteria and verify them with tests, read-back checks, and reconciliation.
+
 ## Think before implementation
 Before proposing code, establish:
 - Exact product: TallyPrime or Tally.ERP 9.
