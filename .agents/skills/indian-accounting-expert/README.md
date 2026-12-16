@@ -1,13 +1,17 @@
-# Indian Accounting Expert
+# Professional Indian Accountant & Tally Expert
 
-**One unified Agent Skill** for Indian accounting, TallyPrime, Tally.ERP 9, and Tally integration development.
+**One unified professional Agent Skill** for Indian accounting, taxation, audit support, corporate compliance, industry accounting, TallyPrime, Tally.ERP 9, and Tally integration development.
 
 Install only this skill. It combines:
 - Indian accounting fundamentals, journal entries, ledgers, vouchers, GST, TDS/TCS, payroll, inventory, costing, reconciliation, financial statements, and period close.
 - TallyPrime company setup, masters, vouchers, GST, inventory, banking, reports, backup, migration, and troubleshooting.
 - Legacy Tally.ERP 9 workflows with explicit separation from TallyPrime features and menus.
 - Developer integrations using XML/HTTP, JSON where supported, ODBC, TDL, middleware, safe voucher writes, idempotency, security, audit trails, migration, and testing.
-- Version-aware routing, official-source verification, and human approval controls.
+- Income tax, GST, TDS/TCS, tax computation, return-preparation support, and statutory reconciliation.
+- Audit readiness, internal controls, forensic red-flag analysis, Companies Act/ROC support, Ind AS/AS issue analysis, and financial reporting.
+- Payroll and labour compliance, import/export and customs accounting, transfer pricing, international tax issue-spotting, and cross-border controls.
+- Industry playbooks for real estate, construction, healthcare, non-profits, agriculture, education, hospitality, SaaS/IT, transport, retail, wholesale, and manufacturing.
+- Version-aware routing, official-source verification, evidence trails, confidentiality, and human approval controls.
 
 ## Install
 
@@ -28,7 +32,7 @@ npx skills add parallelquintillioncoders/pqc-ai-skills --skill indian-accounting
 
 ## Example prompts
 
-### General Indian accounting
+### Professional accounting and taxation
 ```text
 Use indian-accounting-expert. Explain the Indian accounting treatment for
 this transaction. Show ledger mapping, debit/credit entry, narration,
