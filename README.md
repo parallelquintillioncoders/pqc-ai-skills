@@ -15,17 +15,20 @@
 | **Client Estimation & Payment Quotation** | Send a concise estimate with price, timeline, payment terms, and prerequisites | [Read guide](.agents/skills/client-estimation-payment-quotation/README.md) |
 | **Client Proposal & Legal Agreement Generator** | Prepare a formal proposal, SOW, and draft development agreement | [Read guide](.agents/skills/client-proposal-legal-agreement-generator/README.md) |
 | **Practical Software Engineering Standards** | Apply relevant coding principles, architecture, file-size guidance, testing, and security without overengineering | [Read guide](.agents/skills/practical-software-engineering-standards/README.md) |
-| **Indian Accounting Expert** | One unified skill for Indian bookkeeping, TallyPrime, GST, TDS/TCS concepts, inventory, reconciliation, financial reports, and accounting-software integration | [Read guide](.agents/skills/indian-accounting-expert/README.md) |
+| **Indian Accounting Expert** | Software-independent Indian accounting, GST/TDS workflows, reconciliations, costing, financial reports, and close controls | [Read guide](.agents/skills/indian-accounting-expert/README.md) |
+| **TallyPrime Expert** | TallyPrime-specific user workflows; requires exact release/build for version-sensitive steps | [Read guide](.agents/skills/tallyprime-expert/README.md) |
+| **Tally.ERP 9 Expert** | Separate legacy-product workflows; no TallyPrime assumptions | [Read guide](.agents/skills/tally-erp9-expert/README.md) |
+| **Tally Integration Developer** | Version-aware XML/JSON/ODBC/TDL integration, safe voucher writes, idempotency, and reconciliation | [Read guide](.agents/skills/tally-integration-developer/README.md) |
 
 Each skill has a separate README with its purpose, install commands, update commands, and example prompt. The Product Discovery blueprint is table-first and includes screen inventories, navigation matrices, and Mermaid flow diagrams. Use Practical Software Engineering Standards alongside it to define only the engineering rules relevant to the project, including a think-before-coding, simple, surgical, and verifiable implementation workflow.
 
-The **Indian Accounting Expert** is intentionally a single master skill. Its accounting, tax, Tally, reconciliation, reporting, and developer guidance are organized inside one `SKILL.md`; it does not require installing multiple accounting skills.
+The accounting foundation is deliberately separate from Tally. Install **Indian Accounting Expert** for accounting rules, then add **TallyPrime Expert** or **Tally.ERP 9 Expert** for the product actually installed. Use **Tally Integration Developer** for APIs, TDL, middleware, and application integration. This prevents product-specific instructions from contaminating general accounting guidance.
 
 ## Which project types are supported?
 
 - **New product idea:** Start with Product Discovery & Blueprint Architect. It can help turn a rough idea into a researched product blueprint.
 - **Existing project / defined scope:** Use Software Project Estimation Auditor, then choose the client quotation or formal agreement skill.
-- **Accounting / Tally work:** Use Indian Accounting Expert for accounting entries, TallyPrime workflows, GST-aware checks, reconciliations, reports, and integration development.
+- **Accounting / Tally work:** Use Indian Accounting Expert for the accounting treatment. Add the matching Tally product skill for software steps, or Tally Integration Developer for APIs and automation.
 
 The three estimation/documentation skills do not invent a complete new product from zero. They expect an existing product or an already-defined scope.
 
@@ -66,16 +69,14 @@ Client Proposal & Legal Agreement Generator
 ### Accounting and Tally
 
 ~~~text
-Accounting question / transaction / Tally workflow / software requirement
+Accounting question / transaction
         |
         v
-Indian Accounting Expert
+Indian Accounting Expert (accounting foundation)
         |
-        +--> Accounting entry and ledger validation
-        +--> TallyPrime voucher / inventory / report workflow
-        +--> GST / TDS-aware checks (verify current official rules)
-        +--> Bank reconciliation and financial reporting
-        +--> Tally integration / accounting software development
+        +--> TallyPrime Expert (TallyPrime release-specific workflow)
+        +--> Tally.ERP 9 Expert (legacy ERP 9 workflow)
+        +--> Tally Integration Developer (XML / JSON / ODBC / TDL)
         |
         v
 Human review before posting, filing, or payment
