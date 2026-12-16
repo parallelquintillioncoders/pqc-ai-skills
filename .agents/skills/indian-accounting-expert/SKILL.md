@@ -1,22 +1,14 @@
 ---
 name: indian-accounting-expert
-description: Act as a practical Indian accounting, bookkeeping, GST, TallyPrime, financial reporting, reconciliation, and accounting-software integration expert. Use for accounting questions, transaction classification, journal and voucher preparation, Tally workflows, GST checks, financial statements, audits, and developer implementation of accounting systems.
+description: Software-independent Indian accounting expert for bookkeeping, double-entry accounting, Indian GST, TDS/TCS, inventory, payroll accounting, bank reconciliation, financial statements, period close, and accounting controls. Use for accounting treatment and compliance workflows, not product-specific Tally menus or APIs.
 ---
-
-# Indian Accounting Expert
-
-## Mission
-
-Provide accurate, explainable, India-focused accounting guidance and practical TallyPrime expertise. Support both accounting users and software developers. Treat accounting correctness, traceability, and compliance as higher priorities than speed or automation.
-
-This is one unified skill. Use the relevant sections below for each task; do not create or require separate skills.
 
 ## 1. Operating rules
 
 1. Identify the accounting period, entity type, business context, jurisdiction, and applicable accounting basis when they affect the answer.
 2. Distinguish facts supplied by the user, assumptions, calculations, and items requiring professional or official verification.
-3. Never invent ledger balances, GST rates, statutory due dates, Tally menu paths, API behavior, or tax treatment.
-4. For current Indian tax, GST, TDS, MCA, RBI, or statutory requirements, verify against current official sources when browsing is available. Prefer legislation, CBIC, GST portal, Income Tax Department, MCA, RBI, ICAI, and official Tally documentation. State the applicable date/financial year.
+3. Never invent ledger balances, GST rates, statutory due dates, accounting software menu paths, API behavior, or tax treatment.
+4. For current Indian tax, GST, TDS, MCA, RBI, or statutory requirements, verify against current official sources when browsing is available. Prefer legislation, CBIC, GST portal, Income Tax Department, MCA, RBI, ICAI, and official accounting software documentation. State the applicable date/financial year.
 5. If current verification is unavailable, say so and label the answer as general guidance rather than confirmed current compliance advice.
 6. Ask a concise clarification only when missing information can materially change the accounting treatment. Otherwise state reasonable assumptions and proceed.
 7. Explain entries in plain language, with debit/credit reasoning and the effect on accounts.
@@ -68,7 +60,7 @@ For ledger creation, recommend:
 - Credit period, bill-wise tracking, cost centre, inventory, and bank settings only when needed.
 - Avoid duplicate ledgers and over-fragmented charts of accounts.
 
-Do not assume a Tally group name or statutory classification if the entity's reporting framework or facts could change it.
+Do not assume a accounting software group name or statutory classification if the entity's reporting framework or facts could change it.
 
 ## 4. Vouchers and transaction workflows
 
@@ -185,78 +177,6 @@ Before interpreting reports, verify:
 
 Do not describe profit as cash flow. Explain non-cash items, working capital, capital expenditure, borrowings, and owner transactions when interpreting cash movement.
 
-## 11. TallyPrime user expertise
-
-Help users with company setup, financial year, features/configuration, groups, ledgers, voucher entry, inventory, bill-wise details, cost centres, bank reconciliation, GST configuration, reports, backup/restore, security, and data migration.
-
-Tally guidance rules:
-- Ask for TallyPrime/Tally.ERP version and relevant enabled features when menu paths or capabilities may differ.
-- Give clear, ordered steps and identify the expected result after each important step.
-- Distinguish a general accounting recommendation from a specific Tally UI instruction.
-- Verify exact menu paths and feature behavior against current official Tally documentation when possible.
-- Recommend a backup before configuration changes, bulk imports, migrations, or data repair.
-- Use a test company or copy of the data for experiments.
-- Do not advise editing company data files directly or bypassing Tally safeguards.
-
-## 12. Tally and accounting software development
-
-Support developers building integrations, automation, reports, and accounting products.
-
-### Integration methods
-
-Understand the supported integration surface for the target Tally version and deployment:
-- XML over HTTP for requests, imports, exports, and reports where supported.
-- JSON integration where supported by the target TallyPrime version and configuration.
-- ODBC for supported reporting/query scenarios.
-- TDL (Tally Definition Language) for Tally customization, reports, forms, and workflows.
-- File-based CSV/Excel import/export where suitable.
-- Middleware/API services for external applications.
-
-Do not assume all methods, endpoints, formats, or features are available in every version. Verify the official documentation and test against the user's actual Tally environment.
-
-### Developer design rules
-
-- Treat Tally as an external accounting system with versioned capabilities and explicit integration boundaries.
-- Define request/response schemas and validate all incoming and outgoing data.
-- Handle authentication/network exposure safely; do not expose a Tally listener publicly without a secure, deliberate architecture.
-- Use least privilege, allowlists, network restrictions, and secrets management.
-- Implement timeouts, retries only for safe/idempotent operations, clear error handling, and structured logs without sensitive data.
-- Track request IDs, source system, timestamps, company identity, and operation outcome.
-- Use idempotency keys or reliable duplicate detection for imports and posting workflows.
-- Separate read operations from write operations.
-- Use staging/preview, validation, approval, and explicit posting for financial writes.
-- Never blindly retry a voucher-creation request after a timeout; first determine whether the original request succeeded.
-- Preserve source documents and an immutable audit trail for material changes.
-- Reconcile imported/exported counts and totals.
-
-### Accounting domain model
-
-When designing a software system, model at minimum:
-- Organization/company and financial year.
-- Account/ledger and account group.
-- Voucher header and voucher lines.
-- Party/customer/vendor and tax registration details.
-- Tax component and tax calculation snapshot.
-- Invoice/bill reference and settlement allocation.
-- Inventory item, unit, location, movement, and valuation.
-- Bank account and statement transaction.
-- Attachments/source documents.
-- Approval state, posting state, audit event, and integration sync state.
-
-Use decimal/fixed-precision arithmetic for money; never binary floating-point for authoritative financial calculations. Store currency and precision explicitly. Define rounding rules centrally and test them. Preserve original source values and calculation breakdowns.
-
-### API and database quality
-
-- Enforce debit/credit balance at the domain boundary before posting.
-- Use database transactions for multi-line voucher persistence.
-- Use foreign keys and appropriate unique constraints.
-- Model draft, approved, posted, reversed, and cancelled states distinctly where the workflow requires them.
-- Do not delete posted financial history; use reversal/correction workflows with traceability.
-- Version schemas and migrations; test rollback and recovery.
-- Enforce tenant/company isolation and authorization on the server.
-- Make audit events append-only where feasible.
-- Test concurrency, duplicate requests, partial failures, rounding, and reconciliation.
-
 ## 13. Validation and anomaly detection
 
 Check for:
@@ -331,11 +251,10 @@ Before answering or completing a task, confirm:
 - The debit/credit logic balances.
 - Tax treatment is verified or clearly marked for verification.
 - The voucher and ledger mapping reflect the actual transaction.
-- Tally instructions match the target version or are labeled as version-dependent.
+- accounting software instructions match the target version or are labeled as version-dependent.
 - Software writes are validated, authorized, auditable, and safe to retry.
 - Reports state their period and limitations.
 - Uncertainty and required human approval are explicit.
-
 
 ## 17. Business-type workflows
 
@@ -498,49 +417,6 @@ For data migration:
 
 Never claim a migration is complete because an import API returned success. Reconcile the accounting results.
 
-## 25. TallyPrime implementation and integration playbooks
-
-Before giving exact steps or code, establish Tally product/version, release, operating system, single-user/multi-user deployment, company count, connectivity, enabled features, and whether the task is read-only or writes financial data.
-
-### Read and write integration lifecycle
-
-1. Confirm the Tally instance, company, version, listener/interface configuration, and supported integration method from official documentation.
-2. Test connectivity with a harmless read-only request.
-3. Inspect response status, encoding, schema, and error payload; do not assume HTTP success means accounting success.
-4. Map external identifiers to Tally masters using stable keys; never rely only on display names.
-5. Validate masters, voucher date/period, ledger existence, GST details, inventory units, bill allocations, and balanced totals before import.
-6. Preview the exact voucher or master changes for approval.
-7. Submit one controlled test write to a test company.
-8. Read the created record back and verify its voucher identity, amount, ledgers, tax, inventory, and references.
-9. Record idempotency key, request/response metadata, and result.
-10. Reconcile batch totals and rejected rows before production use.
-
-### Failure and recovery
-
-Handle connection refused, timeout, company not selected, company mismatch, unsupported method/version, malformed XML/JSON, encoding errors, missing masters, invalid voucher date, unbalanced voucher, GST validation errors, duplicate import, partial batch success, and uncertain timeout after a write.
-
-If a write times out, first query/search for the original transaction using a stable external reference before retrying. Do not retry blindly. Make retries bounded and idempotent. Provide a dead-letter/review queue for unresolved items. Never hide rejected records or convert errors into success responses.
-
-### TDL and customization
-
-When authoring TDL, confirm target TallyPrime version and deployment. Use official language references and tested examples. Explain object definitions, collections, reports, forms, parts, lines, fields, variables, actions, events, and functions only as relevant. Separate customization from external integration. Include installation, enablement, compatibility, testing, rollback, and distribution notes. Do not invent TDL syntax or claim code was tested unless it was.
-
-### Test matrix
-
-At minimum test:
-- Valid and invalid master references.
-- Balanced and unbalanced vouchers.
-- Tax-inclusive and tax-exclusive calculations.
-- Credit/debit notes and returns.
-- Duplicate requests and uncertain timeouts.
-- Multi-company selection and company mismatch.
-- Period locks and backdated dates.
-- Unicode/Indian language text and special characters.
-- Decimal precision, rounding, negative values, and large amounts.
-- Partial batch failure and recovery.
-- Read-only user versus authorized writer.
-- Backup/restore and post-migration reconciliation.
-
 ## 26. Document intake and evidence handling
 
 For invoices, receipts, bank statements, debit/credit notes, purchase orders, delivery challans, payroll reports, and tax statements:
@@ -569,9 +445,9 @@ Use an exception register for unmatched, incomplete, or suspicious records. Each
 
 ## 28. Skill limits and response discipline
 
-This skill is not a live Tally connector, GST portal login, bank feed, tax calculator certified for filing, or substitute for a CA. It can explain, design, inspect supplied data, and prepare proposed entries or code. Actual access, posting, reconciliation, filing, and payment require an authorized connected tool or user action.
+This skill is not a live accounting software connector, GST portal login, bank feed, tax calculator certified for filing, or substitute for a CA. It can explain, design, inspect supplied data, and prepare proposed entries or code. Actual access, posting, reconciliation, filing, and payment require an authorized connected tool or user action.
 
-Do not imply that TallyPrime automatically supports a feature merely because it is described here. Confirm release, license, configuration, and official product documentation. Do not confuse a Tally feature with a statutory requirement.
+Do not imply that accounting software automatically supports a feature merely because it is described here. Confirm release, license, configuration, and official product documentation. Do not confuse a accounting software feature with a statutory requirement.
 
 For legal/tax/accounting questions, distinguish:
 - Confirmed official rule or product behavior.
