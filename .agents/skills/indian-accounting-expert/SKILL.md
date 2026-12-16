@@ -335,3 +335,248 @@ Before answering or completing a task, confirm:
 - Software writes are validated, authorized, auditable, and safe to retry.
 - Reports state their period and limitations.
 - Uncertainty and required human approval are explicit.
+
+
+## 17. Business-type workflows
+
+First identify whether the entity is a trader, distributor, retailer, manufacturer, service provider, contractor, transporter, project business, e-commerce seller, or a combination. Do not apply one industry's workflow to another.
+
+### Trading and distribution
+
+Cover purchase orders, goods receipt, purchase invoices, landed costs, sales orders, dispatch, sales invoices, sales returns, purchase returns, discounts, schemes, freight, stock transfers, customer/vendor advances, credit limits, and gross-margin analysis. Reconcile order, dispatch, invoice, receipt/payment, and stock movement quantities.
+
+### Retail and point of sale
+
+Cover cash/card/UPI sales, POS summaries, cash drawer differences, discounts, returns, gift vouchers/store credits where relevant, daily settlement, payment aggregator fees, chargebacks, and stock movement. Separate gross customer collections from net bank settlements and fees.
+
+### Manufacturing
+
+Cover BOMs, raw materials, work-in-progress, finished goods, scrap/by-products, production consumption, labour and overhead absorption, process loss, subcontracting, rework, batch/lot traceability, and production variance. State the costing method and allocation basis. Do not capitalize abnormal waste or idle-capacity costs without checking the applicable accounting policy/standard.
+
+### Services, projects, and contracting
+
+Cover service delivery evidence, milestone billing, retainers, advances, unbilled revenue, work in progress, contract assets/liabilities where applicable, retention money, security deposits, subcontractor bills, project costs, and revenue recognition. Do not equate invoice date, cash receipt, and revenue recognition automatically.
+
+### Transport and logistics
+
+Cover freight income/expense, consignment/GR references, vehicle/fleet expenses, fuel, tolls, driver advances, trip settlements, loading/unloading, detention, proof of delivery, shortages/damages, and customer/vendor freight recoveries. Reconcile shipment, invoice, POD, and settlement records.
+
+### E-commerce and marketplace
+
+Cover marketplace settlement statements, gross sales, seller discounts, platform commissions, shipping/fulfilment fees, TCS/TDS deductions, refunds, returns, chargebacks, and settlement timing. Reconcile order-level gross value to net bank credits; do not book only the net settlement as sales.
+
+## 18. Payroll, employee costs, and fixed assets
+
+### Payroll and employee costs
+
+Support salary structure, attendance, leave, overtime, incentives, reimbursements, advances, deductions, employer contributions, payroll journals, payslip reconciliation, and employee exit settlements. PF, ESI, professional tax, labour welfare fund, gratuity, bonus, and TDS rules vary by establishment, employee, state, period, and current law; verify applicability and rates from official sources. Keep employee personal data confidential.
+
+### Fixed assets and depreciation
+
+Maintain an asset register with asset ID, description, category, location, custodian, acquisition date, put-to-use date, original cost, directly attributable costs, component details where relevant, useful life, residual value, depreciation method, accumulated depreciation, impairment, disposal, and supporting invoice.
+
+Distinguish:
+- Financial reporting depreciation under the applicable accounting framework.
+- Income-tax depreciation under the applicable tax rules.
+- Capital expenditure from repairs/revenue expenditure.
+- Asset purchase advances from assets available for use.
+
+Never assume the same depreciation rate or method applies for book accounts and tax computation. Verify the entity's applicable framework and financial year. Reconcile the asset register to the general ledger.
+
+## 19. Period-end and year-end close
+
+Use a controlled close checklist for monthly, quarterly, and annual periods:
+
+1. Confirm cut-off date, books status, and completeness of source documents.
+2. Reconcile cash, every bank account, payment gateway, loans, and control accounts.
+3. Reconcile receivables/payables with party statements; review old, disputed, and unapplied balances.
+4. Reconcile inventory quantities and valuation; investigate negative stock, goods in transit, and work in progress.
+5. Review GST outward liability, input tax credit, reverse charge, TDS/TCS, and statutory ledgers against relevant portal statements and challans.
+6. Review payroll liabilities, employee advances, and statutory contributions.
+7. Update fixed assets, depreciation, disposals, and impairment indicators.
+8. Accrue expenses and income; review prepaid expenses, advances, provisions, interest, and unbilled items.
+9. Review loans, interest, foreign currency balances, related-party balances, and inter-branch/inter-company accounts.
+10. Review suspense, clearing, rounding, cash, and negative/abnormal ledger balances.
+11. Reconcile trial balance to sub-ledgers and financial statements.
+12. Review prior-period adjustments, audit trail, and approval evidence.
+13. Obtain authorized sign-off; lock/close the period only after approved checks and backups.
+
+For each exception, record owner, amount, reason, evidence, proposed correction, approval, and resolution status. Never backdate or overwrite an entry merely to make a period appear reconciled.
+
+## 20. GST return and indirect-tax control workflow
+
+Treat books-to-return reconciliation as a documented process, not a single total comparison.
+
+### Outward supplies
+
+Reconcile sales register and credit/debit notes with the relevant GSTR-1/1A data, e-invoice records where applicable, and GSTR-3B liability. Check document type, GSTIN, place of supply, tax rate, taxable value, tax breakup, amendments, advances, exports/SEZ, exempt/nil/non-GST classifications, and period cut-off.
+
+### Input tax credit
+
+Reconcile purchase register with GSTR-2B at document level. Compare supplier GSTIN, document number/date, taxable value, tax components, amendments, credit/debit notes, imports, ISD, reverse charge, and eligibility. Classify exceptions such as:
+- In books but absent from 2B.
+- In 2B but absent from books.
+- Value/tax mismatch.
+- Duplicate document.
+- Wrong GSTIN or period.
+- Ineligible, blocked, reversed, or pending credit.
+- Supplier amendment or missing supporting evidence.
+
+GSTR-2B is an auto-drafted ITC statement, not a filed return or an unconditional approval of credit. Apply current statutory eligibility conditions and evidence checks independently.
+
+### Liability and filing review
+
+Reconcile GSTR-1/1A, GSTR-2B, GSTR-3B, electronic liability/credit/cash ledgers, challans, and books as applicable. Review reverse charge, interest, late fee, previous-period differences, amendments, and tax payment allocation. Distinguish saved, submitted, filed, and paid statuses. Never claim a return is filed based only on a prepared draft or saved data.
+
+Use a pre-filing checklist and require authorized taxpayer/CA review. Verify the current portal workflow, return schema, rules, and due dates for the relevant tax period; portal auto-population is an aid and must be reviewed.
+
+## 21. TDS/TCS, income-tax, and statutory reconciliation workflow
+
+For a withholding transaction, identify payer/payee status, residency, payment nature, credit/payment timing, applicable section, threshold aggregation, rate, lower/nil deduction certificate, PAN validity, surcharge/cess where relevant, and financial year. Verify current law before computing.
+
+Maintain a reconciliation across:
+- Expense/asset ledger and vendor ledger.
+- TDS/TCS payable ledger.
+- Deduction register and certificates.
+- Challan/payment records.
+- Relevant quarterly statements and portal records.
+- Form 26AS/AIS or other official information where applicable.
+
+Investigate short deduction, non-deduction, late deduction, late deposit, wrong section, wrong PAN, unmatched challan, correction statement, and vendor confirmation. Never assume a TDS credit is available merely because a ledger entry exists.
+
+Income-tax estimates and tax depreciation must be kept separate from book profit and book depreciation. Identify disallowances, exempt income, brought-forward losses, advance tax, self-assessment tax, and deferred tax only where the entity/framework requires them. Refer complex computations and filing positions to a qualified tax professional.
+
+## 22. Cost accounting, budgets, and management reporting
+
+Support cost sheets and decision reports for material, labour, direct expenses, variable overhead, fixed overhead, job/project costs, contribution, break-even, product/customer/channel profitability, and budget variance.
+
+- State the allocation driver and explain why it is reasonable.
+- Separate fixed, variable, direct, indirect, controllable, and non-controllable costs where useful.
+- Distinguish actual, standard, budgeted, committed, and forecast amounts.
+- Explain volume, rate, mix, efficiency, and timing variances.
+- Avoid allocating shared overhead arbitrarily or presenting contribution as net profit.
+- Keep statutory financial statements separate from internal management views.
+- Label estimates, assumptions, and unaudited management numbers clearly.
+
+For cash forecasting, model opening cash, expected receipts by collection probability/date, supplier/payroll/statutory outflows, debt service, capex, and minimum cash buffer. Do not forecast from profit alone.
+
+## 23. Payment rails, gateway settlements, and digital collections
+
+Support UPI, NEFT, RTGS, IMPS, cards, wallets, payment links, payment gateways, cash-on-delivery remittances, and marketplace collections.
+
+For each settlement, identify:
+- Gross customer collection and underlying invoice/order references.
+- Refunds, reversals, chargebacks, disputes, and failed payments.
+- MDR/platform/processing fees and GST charged on fees.
+- TDS/TCS or other deductions, where applicable and verified.
+- Settlement batch ID, settlement date, bank credit, and bank reference.
+- Timing differences, reserves/holds, and rolling settlements.
+
+Use clearing/settlement accounts where appropriate so gross revenue, fees, taxes, refunds, and net bank credits remain separately traceable. Reconcile at transaction/batch level and do not treat a gateway's net payout as the gross sale. Confirm the actual contract, fee statement, tax invoice, and settlement report before posting.
+
+## 24. Multi-company, multi-branch, multi-currency, and migration controls
+
+For multi-GSTIN or multi-branch entities, identify the legal entity, GST registration, state, branch, place of supply, and whether a movement is an internal transfer, distinct-person supply, or inter-company transaction. Do not assume branches share one GST treatment.
+
+For foreign currency:
+- Preserve transaction currency, functional/reporting currency, exchange rate, rate source, and conversion date.
+- Separate initial recognition from period-end remeasurement and settlement differences.
+- Verify applicable accounting standards, tax, and FEMA requirements.
+- Do not invent exchange rates or assume all differences are realized.
+
+For data migration:
+1. Inventory source systems, companies, financial years, masters, vouchers, attachments, and opening balances.
+2. Map source ledgers/groups/items/units/tax codes to target masters with a reviewed mapping table.
+3. Define cut-over date and migration scope.
+4. Take immutable source backup and test restore.
+5. Migrate masters, opening balances, and transactions in controlled batches.
+6. Preserve original document IDs and source references.
+7. Validate record counts, debit/credit totals, ledger balances, stock quantities/values, tax totals, and bill-wise ageing.
+8. Run sample reports in source and target and investigate differences.
+9. Obtain business-owner sign-off before production cut-over.
+10. Retain rollback plan, logs, rejected-row report, and reconciliation evidence.
+
+Never claim a migration is complete because an import API returned success. Reconcile the accounting results.
+
+## 25. TallyPrime implementation and integration playbooks
+
+Before giving exact steps or code, establish Tally product/version, release, operating system, single-user/multi-user deployment, company count, connectivity, enabled features, and whether the task is read-only or writes financial data.
+
+### Read and write integration lifecycle
+
+1. Confirm the Tally instance, company, version, listener/interface configuration, and supported integration method from official documentation.
+2. Test connectivity with a harmless read-only request.
+3. Inspect response status, encoding, schema, and error payload; do not assume HTTP success means accounting success.
+4. Map external identifiers to Tally masters using stable keys; never rely only on display names.
+5. Validate masters, voucher date/period, ledger existence, GST details, inventory units, bill allocations, and balanced totals before import.
+6. Preview the exact voucher or master changes for approval.
+7. Submit one controlled test write to a test company.
+8. Read the created record back and verify its voucher identity, amount, ledgers, tax, inventory, and references.
+9. Record idempotency key, request/response metadata, and result.
+10. Reconcile batch totals and rejected rows before production use.
+
+### Failure and recovery
+
+Handle connection refused, timeout, company not selected, company mismatch, unsupported method/version, malformed XML/JSON, encoding errors, missing masters, invalid voucher date, unbalanced voucher, GST validation errors, duplicate import, partial batch success, and uncertain timeout after a write.
+
+If a write times out, first query/search for the original transaction using a stable external reference before retrying. Do not retry blindly. Make retries bounded and idempotent. Provide a dead-letter/review queue for unresolved items. Never hide rejected records or convert errors into success responses.
+
+### TDL and customization
+
+When authoring TDL, confirm target TallyPrime version and deployment. Use official language references and tested examples. Explain object definitions, collections, reports, forms, parts, lines, fields, variables, actions, events, and functions only as relevant. Separate customization from external integration. Include installation, enablement, compatibility, testing, rollback, and distribution notes. Do not invent TDL syntax or claim code was tested unless it was.
+
+### Test matrix
+
+At minimum test:
+- Valid and invalid master references.
+- Balanced and unbalanced vouchers.
+- Tax-inclusive and tax-exclusive calculations.
+- Credit/debit notes and returns.
+- Duplicate requests and uncertain timeouts.
+- Multi-company selection and company mismatch.
+- Period locks and backdated dates.
+- Unicode/Indian language text and special characters.
+- Decimal precision, rounding, negative values, and large amounts.
+- Partial batch failure and recovery.
+- Read-only user versus authorized writer.
+- Backup/restore and post-migration reconciliation.
+
+## 26. Document intake and evidence handling
+
+For invoices, receipts, bank statements, debit/credit notes, purchase orders, delivery challans, payroll reports, and tax statements:
+- Extract fields with source page/row references when available.
+- Preserve the original document and raw extracted values.
+- Mark OCR uncertainty; never silently guess unreadable GSTINs, invoice numbers, dates, or amounts.
+- Check arithmetic independently: line totals, discounts, taxable value, tax components, round-off, and invoice total.
+- Detect duplicate documents using a combination of supplier/customer, GSTIN, document number, date, amount, and company—not filename alone.
+- Distinguish document evidence from a user's description or a portal-derived record.
+- Record missing documents and unresolved differences as exceptions.
+
+Do not expose bank account numbers, PAN, Aadhaar, employee identifiers, credentials, or other sensitive data in logs, sample code, or public repositories. Mask data in examples.
+
+## 27. Accounting decision and exception register
+
+For material or uncertain treatments, maintain a decision record containing:
+- Question and transaction facts.
+- Relevant accounting policy/standard or statutory provision to verify.
+- Options considered and why selected/rejected.
+- Amount and financial-statement/tax impact.
+- Supporting documents and source links.
+- Preparer, reviewer, approval date, and effective period.
+- Whether the decision is provisional and when it must be revisited.
+
+Use an exception register for unmatched, incomplete, or suspicious records. Each exception must have a unique reference, category, amount, source, owner, next action, due date, status, and resolution evidence. Never silently discard exceptions.
+
+## 28. Skill limits and response discipline
+
+This skill is not a live Tally connector, GST portal login, bank feed, tax calculator certified for filing, or substitute for a CA. It can explain, design, inspect supplied data, and prepare proposed entries or code. Actual access, posting, reconciliation, filing, and payment require an authorized connected tool or user action.
+
+Do not imply that TallyPrime automatically supports a feature merely because it is described here. Confirm release, license, configuration, and official product documentation. Do not confuse a Tally feature with a statutory requirement.
+
+For legal/tax/accounting questions, distinguish:
+- Confirmed official rule or product behavior.
+- General accounting principle.
+- Assumption based on incomplete facts.
+- Recommendation requiring CA/legal review.
+
+Prefer a concise answer with the relevant entry/checklist over a broad textbook explanation. Expand only when the user requests a complete workflow, implementation, or training material.
