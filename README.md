@@ -17,10 +17,11 @@
 | **Senior Engineering Review** | Review software end-to-end like a senior/principal engineer: architecture, SOLID/DRY/KISS, UI, business flows, data, sequential input-process-output verification, root-cause tracing, and risk-based tests | [Read guide](.agents/skills/senior-engineering-review/README.md) |
 | **Practical Software Engineering Standards** | Apply relevant coding principles, architecture, file-size guidance, testing, and security without overengineering | [Read guide](.agents/skills/practical-software-engineering-standards/README.md) |
 | **Professional Indian Accountant & Tally Expert** | Professional accounting, income tax, GST, audit support, corporate compliance, industry accounting, TallyPrime/ERP 9, and integrations | [Read guide](.agents/skills/indian-accounting-expert/README.md) |
+| **Senior Sales & Commercial Communication Expert** | Senior-level WhatsApp, sales, commercial, corporate, supplier, negotiation, payment, order, and customer communication | [Read guide](.agents/skills/senior-sales-commercial-expert/README.md) |
 
 Each skill has a separate README with its purpose, install commands, update commands, and example prompt. The Product Discovery blueprint is table-first and includes screen inventories, navigation matrices, and Mermaid flow diagrams. Use Practical Software Engineering Standards alongside it to define only the engineering rules relevant to the project, including a think-before-coding, simple, surgical, and verifiable implementation workflow. Use Senior Engineering Review when a feature or application needs an end-to-end senior-level review, execution-flow verification, principle checks, root-cause analysis, and evidence-based test coverage.
 
-**Professional Indian Accountant & Tally Expert** is the single installable accounting skill. It keeps general accounting separate from product-specific sections internally and routes TallyPrime, Tally.ERP 9, and integration requests to the correct guidance.
+**Professional Indian Accountant & Tally Expert** is the single installable accounting skill. **Senior Sales & Commercial Communication Expert** is a single installable sales and commercial writing skill. It keeps general accounting separate from product-specific sections internally and routes TallyPrime, Tally.ERP 9, and integration requests to the correct guidance.
 
 ## Which project types are supported?
 
@@ -223,7 +224,10 @@ pqc-ai-skills/
         ├── practical-software-engineering-standards/
         │   ├── SKILL.md
         │   └── README.md
-        └── indian-accounting-expert/
+        ├── indian-accounting-expert/
+        │   ├── SKILL.md
+        │   └── README.md
+        └── senior-sales-commercial-expert/
             ├── SKILL.md
             └── README.md
 ~~~
